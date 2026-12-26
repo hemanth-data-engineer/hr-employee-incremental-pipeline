@@ -1,0 +1,8 @@
+flowchart TD
+    A[HR CSV files] --> B[Auto Loader]
+    B --> C[Bronze employees]
+    C --> D[Clean stream]
+    D --> E[AUTO CDC SCD Type 1 Silver]
+    E --> F[Gold reports]
+    F --> G[Validation]
+    G --> H[Databricks Job]

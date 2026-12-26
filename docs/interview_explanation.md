@@ -1,0 +1,3 @@
+# Interview Explanation
+
+I built a company-style HR employee incremental pipeline in Databricks using simulated data. Auto Loader loads new employee CSV files into Bronze. Lakeflow cleans invalid records, masks email, creates salary bands, and uses AUTO CDC SCD Type 1 to maintain one current record per employee. Day 2 tested 100 updates, 100 inserts, and 50 deletes. Final Bronze had 10,350 rows and Silver had 10,027 current employees with zero invalid rows. Gold reports cover department, location, status, and salary band. A Databricks Job runs the Pipeline and validation, with daily schedule, file-arrival trigger, retries, and failure notification.

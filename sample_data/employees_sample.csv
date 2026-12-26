@@ -1,0 +1,3 @@
+employee_id,employee_name,email,department,job_title,location,manager_id,hire_date,salary,employment_status,operation,event_timestamp
+200001,Employee 1,employee1@example.com,HR,Engineer,Bengaluru,300001,2019-02-02,420000,Active,INSERT,2026-01-01 09:00:00
+200002,Employee 2,employee2@example.com,Finance,Manager,Chennai,300002,2020-03-03,440000,Active,INSERT,2026-01-01 09:00:00
